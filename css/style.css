@@ -1,0 +1,341 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.907);
+    color: white;
+    height: 11vh;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 0px 70px;
+ 
+}
+
+.logo{
+   font-size: 23px;
+}
+
+.nav-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   list-style: none;
+   gap: 25px;
+}
+
+.nav-link li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-link li a:hover{
+    color: #ff5722;
+   
+}
+
+
+.nav-btn{
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    font-size: 19px;
+    padding: 9px 13px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover{
+    transform: scale(1.03);
+    background-color: white;
+    color: #ff5722;
+   
+}
+
+i{
+    font-size: 23px;
+}
+
+
+/* hero section  */
+
+.hero{
+    height: 80vh ;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.39);
+    position: relative;
+    overflow: hidden;
+   
+   
+}
+.hero::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+    height: 90vh ;
+    width: 100%;
+   background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  animation: zoom 15s ease infinite alternate;
+  
+}
+.hero-content{
+    height: 70vh ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+
+.hero-content h1{
+    font-size: 3rem;
+    font-weight: bolder;
+}
+
+
+.hero-btn .btn1{
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    font-size: 19px;
+    padding: 9px 13px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.hero-btn .btn1:hover{
+    transform: scale(1.03);
+    background-color: white;
+    color: #ff5722;
+   
+}
+
+.hero-btn .btn2{
+    background-color: white;
+    color:black;
+    border: none;
+    font-size: 19px;
+    padding: 9px 13px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.hero-btn .btn2:hover{
+    transform: scale(1.03);
+    background-color: white;
+    color: #ff5722;
+   
+}
+
+
+@keyframes zoom{
+    to{
+
+        transform: scale(1.1);
+    }
+    from{
+   transform: scale(1.3);
+    }
+}
+
+
+
+/* Menu Section */
+.menu_section{
+    margin: 80px 110px;
+   
+}
+
+.menu_section h1{
+    margin-bottom: 70px;
+    text-align: center;
+    font-size: 3rem;
+   
+}
+
+
+.card{
+    border-radius: 20px;
+   background-color: white;
+   box-shadow: 0px 15px 35px rgb(0,0,0,0.15);
+   width: 300px;
+
+}
+
+.card img{
+    border-radius: 20px;
+    height: 250px;
+    width: 300px;
+    object-fit: cover;
+}
+
+.card-content{
+    padding: 20px 13px;
+    
+}
+.card-content h2{
+    padding: 10px 0px;
+}
+.price_cart{
+    padding: 10px 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price_cart button{
+    background-color: #ff5722;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 30px;
+    border:none ;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.4;
+}
+
+
+.price_cart button:hover{
+    background-color: #201e1e;
+    color: white;
+}
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(3 ,1fr);
+    gap: 10px;
+}
+.about_section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 90px;
+}
+
+/*about css*/
+.left-about img{
+height: 470px;
+width: 500px;
+border-radius: 40px;
+}
+
+.left-about img:hover{
+    transform: translateY(-10px);
+    transition: 0.5;
+}
+.right-about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 9px;
+}
+.right-about h1{
+    font-size: 2.5rem;
+}
+
+.about-features i{
+    color: #ff5722;
+    
+}
+.about-btn{
+    border-radius: 30px;
+    background-color: #ff5722;
+    color: white;
+    padding: 9px 14px;
+    border: none;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+
+.contact-section h1{
+     font-size: 2.5rem;
+     text-align: center;
+}
+
+.con-main{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    
+}
+
+
+.right-contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+    background-color: #ff5722;
+    padding: 25px 30px;
+    border-radius: 30px;
+}
+
+.right-contact form {
+    display: flex;
+    flex-direction: column; /* Inputs aur button ko ek ke neeche ek layega */
+    gap: 15px; /* Input boxes ke beech ka faasla */
+    width: 100%;
+}
+.right-contact input{
+    width: 36vw;
+    padding: 14px 12px;
+    border-radius: 30px;
+    border: none;
+}
+.right-contact textarea{
+      width: 36vw;
+    padding: 14px 12px;
+    border-radius: 30px;
+    border: none;
+}
+
+
+.btn-con{
+    border-radius: 30px;
+    background-color: rgb(210, 40, 10);
+    color: white;
+    padding: 9px 14px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #201e1e;
+    margin-top: 100px;
+    padding: 70px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+hr{
+    color: aliceblue;
+}
+
+.foot-p{
+    color: white;
+    margin: 20px 0px;
+}
+.foot-p span{
+    color: #ff5722;
+}
